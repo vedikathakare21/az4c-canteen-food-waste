@@ -54,13 +54,6 @@ Write the functions in `canteen/analysis.py`. Each has a docstring that says exa
 4. For each day, the item sold most (by quantity).
 5. The share of orders paid by each payment method, as a percentage rounded to 1 decimal.
 
-## Part C: A small API (stretch, small bonus)
-
-Only if you have time. In `api/app.py`, serve two endpoints (FastAPI is set up for you):
-
-- `GET /summary`: total revenue, the busiest hour and the top 3 items
-- `GET /items/{name}`: how many of that item were sold, and the revenue from it
-
 ## Part D: Forecast next week (required)
 
 Write the functions in `canteen/forecast.py`:
